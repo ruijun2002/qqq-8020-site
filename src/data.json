@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-03",
-  "generatedAt": "2026-12-03T21:04:12Z",
+  "generatedAt": "2026-12-04T10:43:42Z",
   "market": {
     "symbol": "QQQ",
     "close": 672.16,
@@ -1760,7 +1760,7 @@
     },
     {
       "date": "2026-12-03",
-      "open": 663.56,
+      "open": 663.53,
       "high": 675.47,
       "low": 663.42,
       "close": 672.16
@@ -3787,10 +3787,10 @@
     "warnings": []
   },
   "fearGreed": {
-    "value": 46.9,
+    "value": 47.1,
     "rating": "Neutral",
     "ratingZh": "中性",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "source": "CNN",
     "available": true
   },
