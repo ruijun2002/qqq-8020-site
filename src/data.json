@@ -1,27 +1,20 @@
 {
-  "asOf": "2026-12-03",
-  "generatedAt": "2026-12-04T10:43:42Z",
+  "asOf": "2026-12-04",
+  "generatedAt": "2026-12-05T02:58:12Z",
   "market": {
     "symbol": "QQQ",
-    "close": 672.16,
-    "prevClose": 666.26,
-    "changePct": 0.9,
-    "ma50": 700.03,
-    "ma200": 684.97,
-    "crossDistPct": 2.2,
+    "close": 654.41,
+    "prevClose": 672.16,
+    "changePct": -2.6,
+    "ma50": 698.3,
+    "ma200": 685.23,
+    "crossDistPct": 1.9,
     "goldenCross": true,
     "signal": "GOLDEN_CROSS",
     "regime": "GOLDEN",
     "currency": "USD"
   },
   "candles": [
-    {
-      "date": "2025-12-05",
-      "open": 624.38,
-      "high": 628.92,
-      "low": 623.71,
-      "close": 625.48
-    },
     {
       "date": "2025-12-08",
       "open": 627.21,
@@ -1764,13 +1757,16 @@
       "high": 675.47,
       "low": 663.42,
       "close": 672.16
+    },
+    {
+      "date": "2026-12-04",
+      "open": 660.76,
+      "high": 663.93,
+      "low": 652.06,
+      "close": 654.41
     }
   ],
   "ma50Series": [
-    {
-      "date": "2025-12-05",
-      "value": 611.17
-    },
     {
       "date": "2025-12-08",
       "value": 611.74
@@ -2766,13 +2762,13 @@
     {
       "date": "2026-12-03",
       "value": 700.03
+    },
+    {
+      "date": "2026-12-04",
+      "value": 698.3
     }
   ],
   "ma200Series": [
-    {
-      "date": "2025-12-05",
-      "value": 547.3
-    },
     {
       "date": "2025-12-08",
       "value": 547.79
@@ -3768,17 +3764,21 @@
     {
       "date": "2026-12-03",
       "value": 684.97
+    },
+    {
+      "date": "2026-12-04",
+      "value": 685.23
     }
   ],
   "buckets": {
     "regime": "GOLDEN",
-    "total": 19458881,
-    "growthValue": 15631855,
+    "total": 19046294,
+    "growthValue": 15219058,
     "growthAsset": "QQQ",
     "growthShares": 23256.151979,
-    "growthPct": 80.3,
-    "cashValue": 3827026,
-    "cashPct": 19.7,
+    "growthPct": 79.9,
+    "cashValue": 3827235,
+    "cashPct": 20.1,
     "moneyFundRate": 0.02,
     "monthlyWithdrawal": 40000,
     "lastWithdrawalMonth": "2026-12",
@@ -3787,9 +3787,9 @@
     "warnings": []
   },
   "fearGreed": {
-    "value": 47.1,
-    "rating": "Neutral",
-    "ratingZh": "中性",
+    "value": 39.8,
+    "rating": "Fear",
+    "ratingZh": "恐惧",
     "asOf": "2026-12-04",
     "source": "CNN",
     "available": true
@@ -3797,8 +3797,8 @@
   "advice": {
     "signal": "GOLDEN_CROSS",
     "regime": "GOLDEN",
-    "text": "MA50（700.03）在 MA200（684.97）上方，维持 80% QQQ 正常运作。",
-    "detail": "MA50 = 700.03 美元，MA200 = 684.97 美元，偏离 +2.2%。",
+    "text": "MA50（698.3）在 MA200（685.23）上方，维持 80% QQQ 正常运作。",
+    "detail": "MA50 = 698.3 美元，MA200 = 685.23 美元，偏离 +1.9%。",
     "tone": "success"
   }
 }
