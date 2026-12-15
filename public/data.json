@@ -1,34 +1,20 @@
 {
-  "asOf": "2026-12-11",
-  "generatedAt": "2026-12-12T11:17:55Z",
+  "asOf": "2026-12-15",
+  "generatedAt": "2026-12-15T15:32:37Z",
   "market": {
     "symbol": "QQQ",
-    "close": 640.57,
-    "prevClose": 632.6,
-    "changePct": 1.3,
-    "ma50": 688.7,
-    "ma200": 686.11,
-    "crossDistPct": 0.4,
-    "goldenCross": true,
-    "signal": "GOLDEN_CROSS",
-    "regime": "GOLDEN",
+    "close": 632.36,
+    "prevClose": 631.8,
+    "changePct": 0.1,
+    "ma50": 683.86,
+    "ma200": 686.36,
+    "crossDistPct": -0.4,
+    "goldenCross": false,
+    "signal": "DEATH_CROSS",
+    "regime": "DEATH",
     "currency": "USD"
   },
   "candles": [
-    {
-      "date": "2025-12-15",
-      "open": 618.37,
-      "high": 618.42,
-      "low": 609.32,
-      "close": 610.54
-    },
-    {
-      "date": "2025-12-16",
-      "open": 608.26,
-      "high": 613.51,
-      "low": 606.91,
-      "close": 611.75
-    },
     {
       "date": "2025-12-17",
       "open": 613.06,
@@ -1764,17 +1750,23 @@
       "high": 645.28,
       "low": 631.68,
       "close": 640.57
+    },
+    {
+      "date": "2026-12-14",
+      "open": 641.58,
+      "high": 650.16,
+      "low": 631.74,
+      "close": 631.8
+    },
+    {
+      "date": "2026-12-15",
+      "open": 637.43,
+      "high": 639.23,
+      "low": 630.63,
+      "close": 632.36
     }
   ],
   "ma50Series": [
-    {
-      "date": "2025-12-15",
-      "value": 613.56
-    },
-    {
-      "date": "2025-12-16",
-      "value": 613.64
-    },
     {
       "date": "2025-12-17",
       "value": 613.56
@@ -2766,17 +2758,17 @@
     {
       "date": "2026-12-11",
       "value": 688.7
+    },
+    {
+      "date": "2026-12-14",
+      "value": 686.34
+    },
+    {
+      "date": "2026-12-15",
+      "value": 683.86
     }
   ],
   "ma200Series": [
-    {
-      "date": "2025-12-15",
-      "value": 550.52
-    },
-    {
-      "date": "2025-12-16",
-      "value": 551.09
-    },
     {
       "date": "2025-12-17",
       "value": 551.62
@@ -3768,37 +3760,47 @@
     {
       "date": "2026-12-11",
       "value": 686.11
+    },
+    {
+      "date": "2026-12-14",
+      "value": 686.23
+    },
+    {
+      "date": "2026-12-15",
+      "value": 686.36
     }
   ],
   "buckets": {
-    "regime": "GOLDEN",
-    "total": 18725897,
-    "growthValue": 14897193,
-    "growthAsset": "QQQ",
-    "growthShares": 23256.151979,
-    "growthPct": 79.6,
-    "cashValue": 3828704,
-    "cashPct": 20.4,
+    "regime": "DEATH",
+    "total": 18535803,
+    "growthValue": 14706260,
+    "growthAsset": "货基/短债",
+    "growthShares": 0.0,
+    "growthPct": 79.3,
+    "cashValue": 3829543,
+    "cashPct": 20.7,
     "moneyFundRate": 0.02,
     "monthlyWithdrawal": 40000,
     "lastWithdrawalMonth": "2026-12",
     "lastRebalanceYear": 2026,
     "nextRebalanceYear": 2027,
-    "warnings": []
+    "warnings": [
+      "死叉触发，股票桶已转货基/短债"
+    ]
   },
   "fearGreed": {
-    "value": 24.5,
+    "value": 23.0,
     "rating": "Extreme Fear",
     "ratingZh": "极度恐惧",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-15",
     "source": "CNN",
     "available": true
   },
   "advice": {
-    "signal": "GOLDEN_CROSS",
-    "regime": "GOLDEN",
-    "text": "MA50（688.7）在 MA200（686.11）上方，维持 80% QQQ 正常运作。",
-    "detail": "MA50 = 688.7 美元，MA200 = 686.11 美元，偏离 +0.4%。",
-    "tone": "success"
+    "signal": "DEATH_CROSS",
+    "regime": "DEATH",
+    "text": "MA50（683.86）跌破 MA200（686.36），股票桶已转货基/短债，静等金叉恢复。",
+    "detail": "MA50 = 683.86 美元，MA200 = 686.36 美元，偏离 -0.4%。",
+    "tone": "danger"
   }
 }
