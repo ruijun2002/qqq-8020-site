@@ -1,10 +1,10 @@
 {
-  "regime": "GOLDEN",
-  "sharesQQQ": 23470.469326,
-  "parkedValue": 0.0,
-  "cashValue": 3707160.63,
+  "regime": "DEATH",
+  "sharesQQQ": 0.0,
+  "parkedValue": 14704953.15,
+  "cashValue": 3707363.76,
   "moneyFundRate": 0.02,
   "lastWithdrawalMonth": "2026-12",
   "lastRebalanceYear": 2026,
-  "lastUpdatedDate": "2026-12-14"
+  "lastUpdatedDate": "2026-12-15"
 }
