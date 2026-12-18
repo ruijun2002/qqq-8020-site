@@ -1,34 +1,20 @@
 {
-  "asOf": "2026-12-15",
-  "generatedAt": "2026-12-17T01:51:25Z",
+  "asOf": "2026-12-17",
+  "generatedAt": "2026-12-18T00:52:22Z",
   "market": {
     "symbol": "QQQ",
-    "close": 626.53,
-    "prevClose": 631.8,
-    "changePct": -0.8,
-    "ma50": 683.75,
-    "ma200": 686.33,
-    "crossDistPct": -0.4,
+    "close": 667.39,
+    "prevClose": 638.94,
+    "changePct": 4.5,
+    "ma50": 679.53,
+    "ma200": 686.8,
+    "crossDistPct": -1.1,
     "goldenCross": false,
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
     "currency": "USD"
   },
   "candles": [
-    {
-      "date": "2025-12-17",
-      "open": 613.06,
-      "high": 613.65,
-      "low": 600.28,
-      "close": 600.41
-    },
-    {
-      "date": "2025-12-18",
-      "open": 609.8,
-      "high": 612.93,
-      "low": 606.92,
-      "close": 609.11
-    },
     {
       "date": "2025-12-19",
       "open": 611.95,
@@ -1764,17 +1750,23 @@
       "high": 639.23,
       "low": 626.34,
       "close": 626.53
+    },
+    {
+      "date": "2026-12-16",
+      "open": 635.36,
+      "high": 641.92,
+      "low": 627.83,
+      "close": 638.94
+    },
+    {
+      "date": "2026-12-17",
+      "open": 650.73,
+      "high": 667.68,
+      "low": 650.19,
+      "close": 667.39
     }
   ],
   "ma50Series": [
-    {
-      "date": "2025-12-17",
-      "value": 613.56
-    },
-    {
-      "date": "2025-12-18",
-      "value": 613.51
-    },
     {
       "date": "2025-12-19",
       "value": 613.64
@@ -2766,17 +2758,17 @@
     {
       "date": "2026-12-15",
       "value": 683.75
+    },
+    {
+      "date": "2026-12-16",
+      "value": 681.33
+    },
+    {
+      "date": "2026-12-17",
+      "value": 679.53
     }
   ],
   "ma200Series": [
-    {
-      "date": "2025-12-17",
-      "value": 551.62
-    },
-    {
-      "date": "2025-12-18",
-      "value": 552.15
-    },
     {
       "date": "2025-12-19",
       "value": 552.8
@@ -3768,39 +3760,45 @@
     {
       "date": "2026-12-15",
       "value": 686.33
+    },
+    {
+      "date": "2026-12-16",
+      "value": 686.51
+    },
+    {
+      "date": "2026-12-17",
+      "value": 686.8
     }
   ],
   "buckets": {
     "regime": "DEATH",
-    "total": 18412317,
-    "growthValue": 14704953,
+    "total": 18414335,
+    "growthValue": 14706565,
     "growthAsset": "货基/短债",
     "growthShares": 0.0,
     "growthPct": 79.9,
-    "cashValue": 3707364,
+    "cashValue": 3707770,
     "cashPct": 20.1,
     "moneyFundRate": 0.02,
     "monthlyWithdrawal": 40000,
     "lastWithdrawalMonth": "2026-12",
     "lastRebalanceYear": 2026,
     "nextRebalanceYear": 2027,
-    "warnings": [
-      "死叉触发，股票桶已转货基/短债"
-    ]
+    "warnings": []
   },
   "fearGreed": {
-    "value": 22.6,
-    "rating": "Extreme Fear",
-    "ratingZh": "极度恐惧",
-    "asOf": "2026-12-16",
+    "value": 32.0,
+    "rating": "Fear",
+    "ratingZh": "恐惧",
+    "asOf": "2026-12-17",
     "source": "CNN",
     "available": true
   },
   "advice": {
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
-    "text": "MA50（683.75）跌破 MA200（686.33），股票桶已转货基/短债，静等金叉恢复。",
-    "detail": "MA50 = 683.75 美元，MA200 = 686.33 美元，偏离 -0.4%。",
+    "text": "MA50（679.53）跌破 MA200（686.8），股票桶已转货基/短债，静等金叉恢复。",
+    "detail": "MA50 = 679.53 美元，MA200 = 686.8 美元，偏离 -1.1%。",
     "tone": "danger"
   }
 }
