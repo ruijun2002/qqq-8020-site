@@ -1,27 +1,20 @@
 {
-  "asOf": "2026-12-17",
-  "generatedAt": "2026-12-18T00:52:22Z",
+  "asOf": "2026-12-18",
+  "generatedAt": "2026-12-19T00:46:22Z",
   "market": {
     "symbol": "QQQ",
-    "close": 667.39,
-    "prevClose": 638.94,
-    "changePct": 4.5,
-    "ma50": 679.53,
-    "ma200": 686.8,
-    "crossDistPct": -1.1,
+    "close": 677.9,
+    "prevClose": 667.39,
+    "changePct": 1.6,
+    "ma50": 678.13,
+    "ma200": 687.14,
+    "crossDistPct": -1.3,
     "goldenCross": false,
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
     "currency": "USD"
   },
   "candles": [
-    {
-      "date": "2025-12-19",
-      "open": 611.95,
-      "high": 617.62,
-      "low": 611.87,
-      "close": 617.05
-    },
     {
       "date": "2025-12-22",
       "open": 621.35,
@@ -1760,17 +1753,20 @@
     },
     {
       "date": "2026-12-17",
-      "open": 650.73,
+      "open": 650.66,
       "high": 667.68,
       "low": 650.19,
       "close": 667.39
+    },
+    {
+      "date": "2026-12-18",
+      "open": 664.88,
+      "high": 677.9,
+      "low": 663.34,
+      "close": 677.9
     }
   ],
   "ma50Series": [
-    {
-      "date": "2025-12-19",
-      "value": 613.64
-    },
     {
       "date": "2025-12-22",
       "value": 614.24
@@ -2766,13 +2762,13 @@
     {
       "date": "2026-12-17",
       "value": 679.53
+    },
+    {
+      "date": "2026-12-18",
+      "value": 678.13
     }
   ],
   "ma200Series": [
-    {
-      "date": "2025-12-19",
-      "value": 552.8
-    },
     {
       "date": "2025-12-22",
       "value": 553.44
@@ -3768,16 +3764,20 @@
     {
       "date": "2026-12-17",
       "value": 686.8
+    },
+    {
+      "date": "2026-12-18",
+      "value": 687.14
     }
   ],
   "buckets": {
     "regime": "DEATH",
-    "total": 18414335,
-    "growthValue": 14706565,
+    "total": 18415344,
+    "growthValue": 14707371,
     "growthAsset": "货基/短债",
     "growthShares": 0.0,
     "growthPct": 79.9,
-    "cashValue": 3707770,
+    "cashValue": 3707973,
     "cashPct": 20.1,
     "moneyFundRate": 0.02,
     "monthlyWithdrawal": 40000,
@@ -3787,18 +3787,18 @@
     "warnings": []
   },
   "fearGreed": {
-    "value": 32.0,
+    "value": 40.4,
     "rating": "Fear",
     "ratingZh": "恐惧",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "CNN",
     "available": true
   },
   "advice": {
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
-    "text": "MA50（679.53）跌破 MA200（686.8），股票桶已转货基/短债，静等金叉恢复。",
-    "detail": "MA50 = 679.53 美元，MA200 = 686.8 美元，偏离 -1.1%。",
+    "text": "MA50（678.13）跌破 MA200（687.14），股票桶已转货基/短债，静等金叉恢复。",
+    "detail": "MA50 = 678.13 美元，MA200 = 687.14 美元，偏离 -1.3%。",
     "tone": "danger"
   }
 }
