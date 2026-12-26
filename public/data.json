@@ -1,27 +1,20 @@
 {
-  "asOf": "2026-12-23",
-  "generatedAt": "2026-12-25T01:30:10Z",
+  "asOf": "2026-12-24",
+  "generatedAt": "2026-12-26T01:27:28Z",
   "market": {
     "symbol": "QQQ",
-    "close": 677.26,
-    "prevClose": 669.19,
-    "changePct": 1.2,
-    "ma50": 673.8,
-    "ma200": 688.19,
-    "crossDistPct": -2.1,
+    "close": 680.84,
+    "prevClose": 677.26,
+    "changePct": 0.5,
+    "ma50": 672.84,
+    "ma200": 688.55,
+    "crossDistPct": -2.3,
     "goldenCross": false,
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
     "currency": "USD"
   },
   "candles": [
-    {
-      "date": "2025-12-26",
-      "open": 624.66,
-      "high": 625.52,
-      "low": 623.14,
-      "close": 623.89
-    },
     {
       "date": "2025-12-29",
       "open": 620.1,
@@ -1764,13 +1757,16 @@
       "high": 677.74,
       "low": 666.39,
       "close": 677.26
+    },
+    {
+      "date": "2026-12-24",
+      "open": 679.05,
+      "high": 683.49,
+      "low": 678.54,
+      "close": 680.84
     }
   ],
   "ma50Series": [
-    {
-      "date": "2025-12-26",
-      "value": 615.59
-    },
     {
       "date": "2025-12-29",
       "value": 616.01
@@ -2766,13 +2762,13 @@
     {
       "date": "2026-12-23",
       "value": 673.8
+    },
+    {
+      "date": "2026-12-24",
+      "value": 672.84
     }
   ],
   "ma200Series": [
-    {
-      "date": "2025-12-26",
-      "value": 555.68
-    },
     {
       "date": "2025-12-29",
       "value": 556.44
@@ -3768,16 +3764,20 @@
     {
       "date": "2026-12-23",
       "value": 688.19
+    },
+    {
+      "date": "2026-12-24",
+      "value": 688.55
     }
   ],
   "buckets": {
     "regime": "DEATH",
-    "total": 18420390,
-    "growthValue": 14711400,
+    "total": 18421399,
+    "growthValue": 14712207,
     "growthAsset": "货基/短债",
     "growthShares": 0.0,
     "growthPct": 79.9,
-    "cashValue": 3708989,
+    "cashValue": 3709192,
     "cashPct": 20.1,
     "moneyFundRate": 0.02,
     "monthlyWithdrawal": 40000,
@@ -3797,8 +3797,8 @@
   "advice": {
     "signal": "DEATH_CROSS",
     "regime": "DEATH",
-    "text": "MA50（673.8）跌破 MA200（688.19），股票桶已转货基/短债，静等金叉恢复。",
-    "detail": "MA50 = 673.8 美元，MA200 = 688.19 美元，偏离 -2.1%。",
+    "text": "MA50（672.84）跌破 MA200（688.55），股票桶已转货基/短债，静等金叉恢复。",
+    "detail": "MA50 = 672.84 美元，MA200 = 688.55 美元，偏离 -2.3%。",
     "tone": "danger"
   }
 }
